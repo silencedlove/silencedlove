@@ -5,9 +5,12 @@
 <img width="150" height="150" alt="1000019084" src="https://github.com/user-attachments/assets/8d53f4d1-7564-42ff-89b4-3afeb2cda3cf" />
 
 <br>
+
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&letterSpacing=-1px&duration=5300&pause=1000&color=3E74A1&center=true&multiline=true&separator=%3C&lines=I+don't+think+these+words+will+work;%3CThey+make+no+sense)](https://git.io/typing-svg)
+
+<br>
 
 <br>
 
@@ -27,14 +30,19 @@
 
 
 
+<br>
+
+<br>
 
 <div align="center">
  
- [𝓐ta](https://shuichisaiharaa.atabook.org/) ‎ 
+ [𝓐ta](https://shuichisaiharaa.atabook.org/) 
+ ‎ 
   ‎ 
    [𝓢page](https://kissofdecay.straw.page/)
 
  </dv>
+ <br>
 
  <details>
   <summary> 𝐵𝓎𝒾 </summary>
@@ -69,6 +77,7 @@
  *< shio, Ren, Ira, Jamie, Aru, May  + green names  😁😁 3*
 
 </details>
+<br>
 
 ![](https://komarev.com/ghpvc/?username=kissofdecay&color=385236&label=renlings)
 
