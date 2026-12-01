@@ -1,14 +1,25 @@
-<img width="736" height="408" alt="1000019041" src="https://github.com/user-attachments/assets/2ab1d71a-32b1-45ff-ae81-e19e5adb1254" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&letterSpacing=-1px&duration=5300&pause=1000&color=7E9DA1&center=true&multiline=true&separator=%3C&lines=Write+about+you+tonight%3C"You're+the+one")](https://git.io/typing-svg)
+
+<div align="center">
+
+<img width="150" height="150" alt="1000019084" src="https://github.com/user-attachments/assets/8d53f4d1-7564-42ff-89b4-3afeb2cda3cf" />
+
+<br>
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&letterSpacing=-1px&duration=5300&pause=1000&color=3E74A1&center=true&multiline=true&separator=%3C&lines=I+don't+think+these+words+will+work;%3CThey+make+no+sense)](https://git.io/typing-svg)
+
+<br>
+
+
+<img width="736" height="325" alt="1000019083" src="https://github.com/user-attachments/assets/e56f05ad-1b3a-4fa0-9eb6-ef46a07f3746" />
 
 
 
 
 
 
-
-
-
-
+<br>
 
 
 
@@ -26,7 +37,7 @@
  </dv>
 
  <details>
-  <summary> byi ! </summary>
+  <summary> 𝐵𝓎𝒾 </summary>
 
   *I speak Georgian, English and though I cannot properly talk, I very much understand russian. I'm also learning German (⁠•⁠ ⁠▽⁠ ⁠•⁠;⁠)*
 
@@ -45,7 +56,7 @@
 
 
 <details>
-  <summary>extra</summary>
+  <summary>𝐸𝓍𝓉𝓇𝒶𝓈</summary>
 
  *I really like yapping. when I open my mouth boy it'll take a while before it closes 😳😳. I'm not very good at responding so if you rant or vent I probably wouldn't have a good response most times, but I can always lend an ear anyway*
 
