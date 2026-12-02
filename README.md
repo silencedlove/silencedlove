@@ -74,7 +74,7 @@
 
  **shotout to all the cool friends and oomfs I have met on here 👀**
 
- *< shio, Ren, Ira, Jamie, Aru, May  + green names  😁😁 3*
+ *< Shio, Ren, Ira, Jamie, Aru, May  + green names  😁😁 3*
 
 </details>
 <br>
